@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Linna Mao": {},
+    "Peishuai Liu": {},
+    "Jingyang Li": {},
+    "Xuhui Wang": {},
+    "Hengjie Su": {},
+    "Xin Zhang": {},
+    "Jing Sun": {},
+    "Ting Li": {
+      "orcid": "0000-0001-5145-3024"
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.6084/m9.figshare.30479234.v1",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/s41597-025-06250-8",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001327",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001327",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Tactile-evoked EEG Dataset for Natural Perception Using an Integrated Stimulation-Recording Framework",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "1.47 GB (162 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "This dataset contains continuous 1,000 Hz wireless scalp EEG recorded from 10 healthy right-handed adult male participants during passive natural tactile perception. Motorized curved and flat rollers brought three materials (artificial fur, artificial leather, sandpaper) into contact with the left and right palms across 80 blocks (about 5 hours). Recordings were converted from the original Figshare release into BIDS-EEG in BrainVision format, with photoelectric stimulus markers.",
+  "methods_description": "EEG was recorded with a Neuracle NeuSen W wireless system at 1,000 Hz with a CPz reference. Each participant completed 4 blocks per hand, each with 54 four-second trials (2 s passive material contact followed by 2 s suspended rest). Stimulus onsets were marked with a photoelectric sensor.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "tactile perception"
+    },
+    {
+      "term": "Touch",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
+    },
+    {
+      "term": "material texture"
+    },
+    {
+      "term": "passive stimulation"
+    },
+    {
+      "term": "event-related potentials"
+    }
+  ],
+  "source_hash": "154140d257fe672412b270ec00e789aa249743147e8bc31dfeca074724466d94"
+}
