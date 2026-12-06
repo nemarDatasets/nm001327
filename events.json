@@ -1,0 +1,25 @@
+{
+  "onset": {
+    "Description": "Stimulus onset in seconds relative to block start",
+    "Units": "s",
+    "LongName": "Event onset"
+  },
+  "duration": {
+    "Description": "Active passive-touch contact duration in seconds",
+    "Units": "s",
+    "LongName": "Event duration"
+  },
+  "sample": {
+    "Description": "Stimulus onset in integer samples (0-indexed at 1000 Hz)",
+    "LongName": "Event sample"
+  },
+  "trial_type": {
+    "Description": "Photoelectric tactile stimulus code from EEG.event",
+    "Levels": {
+      "1": "Photoelectric roller synchronization tactile stimulus marker '1' (passive contact sequence: artificial fur, artificial leather, sandpaper; see README.md)",
+      "2": "Photoelectric roller synchronization tactile stimulus marker '2' (passive contact sequence: artificial fur, artificial leather, sandpaper; see README.md)",
+      "3": "Photoelectric roller synchronization tactile stimulus marker '3' (passive contact sequence: artificial fur, artificial leather, sandpaper; see README.md)"
+    },
+    "LongName": "Event category"
+  }
+}

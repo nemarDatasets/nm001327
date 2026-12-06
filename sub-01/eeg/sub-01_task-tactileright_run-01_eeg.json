@@ -1,0 +1,21 @@
+{
+  "TaskName": "tactileright",
+  "TaskDescription": "Passive natural tactile stimulation on the right palm via a motorized hexagonal-derived curved/flat roller rotating sequentially across artificial fur, artificial leather, and sandpaper (54 trials per block: 2 s tactile contact + 2 s suspended rest; Mao et al., Scientific Data 2025).",
+  "Manufacturer": "Neuracle",
+  "ManufacturersModelName": "NeuSen W",
+  "EEGPlacementScheme": "10-10",
+  "EEGReference": "CPz",
+  "SamplingFrequency": 1000.0,
+  "PowerLineFrequency": 50,
+  "EEGChannelCount": 22,
+  "EOGChannelCount": 0,
+  "ECGChannelCount": 0,
+  "EMGChannelCount": 0,
+  "MiscChannelCount": 0,
+  "TriggerChannelCount": 0,
+  "HardwareFilters": "n/a",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "RecordingDuration": 231.0,
+  "InstitutionName": "Institute of Biomedical Engineering, Chinese Academy of Medical Sciences & Peking Union Medical College"
+}

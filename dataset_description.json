@@ -1,0 +1,37 @@
+{
+  "Name": "Tactile-evoked EEG Dataset for Natural Perception Using an Integrated Stimulation-Recording Framework",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "raw",
+  "Version": "1.0.0",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Linna Mao",
+    "Peishuai Liu",
+    "Jingyang Li",
+    "Xuhui Wang",
+    "Hengjie Su",
+    "Xin Zhang",
+    "Jing Sun",
+    "Ting Li"
+  ],
+  "HowToAcknowledge": "Please cite the original data release and associated publication listed in SourceDatasets and ReferencesAndLinks.",
+  "EthicsApprovals": [
+    "This study was approved by the Ethics Review Committee of Tianjin University (TJUE-2021-019), and 10 healthy participants (ages 20–26 years, male, Right-handed) were recruited. All participants had no history of neurological or musculoskeletal disorders, did not take medications that affect the central nervous system, had no mental health conditions, maintained normal living habits, and had no wounds, scars, or skin conditions on their scalp. All experiments were conducted in accordance with the approved guidelines. All participants were informed and understood the experimental procedures and possible problems before the experiment. After understanding the details and potential risks, all participants provided written informed consent before participating in the study and were fully informed about the nature of the research, including the recording of EEG data. All participants were also informed that the anonymized data collected in this study would be publicly shared for research purposed and provided their consent for such data sharing."
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://figshare.com/articles/dataset/30479234/1",
+      "DOI": "10.6084/m9.figshare.30479234.v1",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1038/s41597-025-06250-8"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "nemar-digestion-framework EEGLAB MAT to BrainVision BIDS-EEG converter",
+      "Description": "Converted all 1000 Hz Neuracle NeuSen W EEGLAB-compatible .mat recordings from Figshare 10.6084/m9.figshare.30479234.v1 data/mat_doc/ into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG."
+    }
+  ]
+}

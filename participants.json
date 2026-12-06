@@ -1,0 +1,14 @@
+{
+  "sex": {
+    "Description": "Biological sex of the participant (all 10 recruited participants were adult males aged 20-26 years)",
+    "Levels": {
+      "M": "Male"
+    }
+  },
+  "handedness": {
+    "Description": "Dominant hand of the participant",
+    "Levels": {
+      "R": "Right-handed"
+    }
+  }
+}
