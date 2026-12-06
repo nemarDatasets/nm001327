@@ -1,23 +1,23 @@
-name	type	units	sampling_frequency	status
-FCz	EEG	µV	1000.0	good
-FC1	EEG	µV	1000.0	good
-FC2	EEG	µV	1000.0	good
-FC3	EEG	µV	1000.0	good
-FC4	EEG	µV	1000.0	good
-FC5	EEG	µV	1000.0	good
-FC6	EEG	µV	1000.0	good
-Cz	EEG	µV	1000.0	good
-C1	EEG	µV	1000.0	good
-C2	EEG	µV	1000.0	good
-C3	EEG	µV	1000.0	good
-C4	EEG	µV	1000.0	good
-C5	EEG	µV	1000.0	good
-C6	EEG	µV	1000.0	good
-T7	EEG	µV	1000.0	good
-T8	EEG	µV	1000.0	good
-CP1	EEG	µV	1000.0	good
-CP2	EEG	µV	1000.0	good
-CP3	EEG	µV	1000.0	good
-CP4	EEG	µV	1000.0	good
-CP5	EEG	µV	1000.0	good
-CP6	EEG	µV	1000.0	good
+name	type	units	sampling_frequency	status	description
+FCz	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+FC1	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+FC2	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+FC3	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+FC4	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+FC5	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+FC6	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+Cz	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+C1	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+C2	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+C3	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+C4	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+C5	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+C6	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+T7	EEG	µV	1000.0	good	Active bilateral temporal 10-20 scalp EEG lead retained in Figshare v1 EEG.chanlocs alongside the 20 non-reference sensorimotor leads from Mao et al. (2025) Fig. 2 (CPz online reference)
+T8	EEG	µV	1000.0	good	Active bilateral temporal 10-20 scalp EEG lead retained in Figshare v1 EEG.chanlocs alongside the 20 non-reference sensorimotor leads from Mao et al. (2025) Fig. 2 (CPz online reference)
+CP1	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+CP2	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+CP3	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+CP4	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+CP5	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
+CP6	EEG	µV	1000.0	good	Active sensorimotor scalp EEG lead shown in Mao et al. (2025) Fig. 2 (CPz online reference)
