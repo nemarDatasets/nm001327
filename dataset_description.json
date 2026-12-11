@@ -33,5 +33,6 @@
       "Name": "nemar-digestion-framework EEGLAB MAT to BrainVision BIDS-EEG converter",
       "Description": "Converted all 1000 Hz Neuracle NeuSen W EEGLAB-compatible .mat recordings from Figshare 10.6084/m9.figshare.30479234.v1 data/mat_doc/ into de-identified IEEE_FLOAT_32 BrainVision BIDS-EEG."
     }
-  ]
+  ],
+  "DatasetDOI": "10.82901/nemar.nm001327"
 }
