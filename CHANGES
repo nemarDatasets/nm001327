@@ -1,3 +1,6 @@
+1.0.2 2026-12-11
+  - Document the exact index-by-index 22-channel reconciliation against Figshare v1 (10.6084/m9.figshare.30479234.v1) EEG.chanlocs (21 Fig. 2 / Usage Notes sites minus omitted online reference CPz plus 2 retained bilateral temporal scalp leads T7 and T8 = 22 active scalp EEG channels), keep verified sidecars and CC-BY-4.0 attribution intact, and add .gitattributes.
+
 1.0.1 2026-12-06
   - Reconciled the 22 active scalp EEG channels stored in Figshare v1 EEG.data/EEG.chanlocs (20 non-reference sensorimotor leads from Mao et al., 2025, Fig. 2 [FCz, FC1-FC6, Cz, C1-C6, CP1-CP6; CPz online reference omitted] plus 2 bilateral temporal 10-20 leads [T7, T8]) against the paper's 21-electrode Fig. 2 / Usage Notes count in README.md and *_channels.tsv description column.
 
