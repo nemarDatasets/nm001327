@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001327-blue)](https://doi.org/10.82901/nemar.nm001327)
+
 # Tactile-evoked EEG Dataset for Natural Perception Using an Integrated Stimulation-Recording Framework
 
 ## Overview
