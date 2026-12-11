@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Tactile-evoked EEG Dataset for Natural Perception Using an Integrated Stimulation-Recording Framework",
-  "description": "Continuous 22-channel wireless scalp EEG recorded from 10 healthy right-handed adult male participants during passive natural tactile perception. A motorized roller system delivered curved and flat contact with three materials (artificial fur, artificial leather, sandpaper) to the left and right palms across 80 blocks, totaling roughly 5 hours of data. The dataset is a BIDS-EEG conversion (BrainVision format) of the Figshare release accompanying the Scientific Data publication.",
-  "methods_description": "EEG was recorded at 1000 Hz with a Neuracle NeuSen W wireless system (CPz online reference). Each participant completed 4 blocks per hand of 54 four-second trials, each with 2 s of passive material contact and 2 s of suspended rest. Photoelectric stimulus markers were recorded to indicate the stimulus events.",
+  "description": "Continuous 1,000 Hz scalp EEG recorded from 10 healthy right-handed adult male participants during passive natural tactile perception. A motorized roller delivered curved or flat contact with three materials (artificial fur, artificial leather, sandpaper) to the left and right palms across 80 blocks (about 5 hours in total). The dataset was acquired with an integrated stimulation-recording framework and is provided in BIDS-EEG (BrainVision) format.",
+  "methods_description": "EEG was recorded with a 64-channel wireless Neuracle NeuSen W amplifier at 1,000 Hz with a CPz online reference. The deposited recordings contain 22 channels. Each participant completed 4 left-palm and 4 right-palm blocks of 54 four-second trials, each trial having 2 s of passive material contact and 2 s of suspended rest. Photoelectric triggers marked the stimulus events.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,12 +26,12 @@
       "term": "tactile perception"
     },
     {
-      "term": "somatosensory"
-    },
-    {
       "term": "Touch",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
+    },
+    {
+      "term": "somatosensory"
     },
     {
       "term": "material texture"
@@ -80,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "824e28541e8f6c8bbcccaf7b88f7abd5bb7f98dc8ca4d1ce9c71a0b98970cf84"
+  "source_hash": "655e3ab7de60a8c45c8b40bf9b222952293d4c8b08aa8aa92317879ed8adabd0"
 }
