@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Tactile-evoked EEG Dataset for Natural Perception Using an Integrated Stimulation-Recording Framework",
-  "description": "Continuous 1,000 Hz scalp EEG recorded from 10 healthy right-handed adult male participants during passive natural tactile perception. A motorized roller delivered curved or flat contact with three materials (artificial fur, artificial leather, sandpaper) to the left and right palms across 80 blocks (about 5 hours in total). The dataset was acquired with an integrated stimulation-recording framework and is provided in BIDS-EEG (BrainVision) format.",
-  "methods_description": "EEG was recorded with a 64-channel wireless Neuracle NeuSen W amplifier at 1,000 Hz with a CPz online reference. The deposited recordings contain 22 channels. Each participant completed 4 left-palm and 4 right-palm blocks of 54 four-second trials, each trial having 2 s of passive material contact and 2 s of suspended rest. Photoelectric triggers marked the stimulus events.",
+  "description": "This dataset contains continuous 1000 Hz scalp EEG recorded from 10 healthy right-handed adult male participants during passive natural tactile perception. A motorized roller stimulated the left and right palms with three materials (artificial fur, artificial leather, sandpaper) across 80 blocks, about 5 hours in total. Photoelectric triggers mark the stimulus events. The data were converted from the original Figshare release into BIDS-EEG in BrainVision format.",
+  "methods_description": "EEG was acquired with a Neuracle NeuSen W wireless amplifier at 1000 Hz, with CPz as the online reference. The deposited files contain 22 scalp channels. Each participant completed 4 left-palm and 4 right-palm blocks of 54 four-second trials, each trial consisting of 2 s of passive material contact and 2 s of rest. A motorized curved or flat roller delivered the tactile stimulation.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,9 +26,9 @@
       "term": "tactile perception"
     },
     {
-      "term": "Touch",
+      "term": "Touch Perception",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D014110"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D055698"
     },
     {
       "term": "somatosensory"
@@ -80,5 +80,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "655e3ab7de60a8c45c8b40bf9b222952293d4c8b08aa8aa92317879ed8adabd0"
+  "source_hash": "5388d5827ed5dab8b46f2e56c4253a812d8c3a8a40213d0916d4a86950aa2f6c"
 }
